@@ -1,8 +1,3 @@
-tensorflow==2.20.0
-pandas 
-numpy 
-scikit-learn
-tensorboard
-matplotlib
+tensorflow-cpu==2.20.0
+numpy
 streamlit
-scikeras
